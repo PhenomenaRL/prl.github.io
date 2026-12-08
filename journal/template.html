@@ -5,7 +5,8 @@
             NEW POST CHECKLIST (copy this file to journal/<slug>.html, then):
             1. DELETE the robots noindex line below.
             2. Replace every POST_TITLE, POST_DESCRIPTION, POST_SLUG,
-               POST_KEYWORDS, YYYY-MM-DD and author placeholder, here and
+               POST_KEYWORDS, YYYY-MM-DD, author and AUTHOR_PROFILE_URL
+               placeholder (a LinkedIn/GitHub profile per author), here and
                in the JSON-LD block. Keep the description identical in the
                meta, OG, Twitter and JSON-LD tags, and keep the authors
                identical to the "Authors:" footer. JSON-LD dates need a
@@ -94,15 +95,18 @@
                     "author": [
                         {
                             "@type": "Person",
-                            "name": "Author A"
+                            "name": "Author A",
+                            "url": "AUTHOR_PROFILE_URL"
                         },
                         {
                             "@type": "Person",
-                            "name": "John Smith"
+                            "name": "John Smith",
+                            "url": "AUTHOR_PROFILE_URL"
                         },
                         {
                             "@type": "Person",
-                            "name": "Jane Smith"
+                            "name": "Jane Smith",
+                            "url": "AUTHOR_PROFILE_URL"
                         }
                     ],
                     "publisher": {
