@@ -1246,7 +1246,24 @@ body.is-preload #footer {
         transform 1s ease-out 0.7s;
 }
 
+/* Publication date under the post title */
+.journal-main .journal-date {
+    max-width: 800px;
+    margin: -3rem 0 4rem auto;
+    text-align: right;
+    color: #666;
+    font-size: 0.85rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        opacity 1s ease-out 0.2s,
+        transform 1s ease-out 0.2s;
+}
+
 body:not(.is-preload) .journal-main h1,
+body:not(.is-preload) .journal-main .journal-date,
 body:not(.is-preload) .journal-content {
     opacity: 1;
     transform: translateY(0);

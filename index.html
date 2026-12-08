@@ -44,10 +44,46 @@
             name="viewport"
             content="width=device-width, initial-scale=1"
         />
-        <link rel="stylesheet" href="assets/css/main.css?v=26" />
+        <link rel="stylesheet" href="assets/css/main.css?v=27" />
         <noscript
             ><link rel="stylesheet" href="assets/css/noscript.css"
         /></noscript>
+
+        <!-- Structured data (JSON-LD) -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Organization",
+                    "@id": "https://phenomenareplicationlab.ca/#org",
+                    "name": "Phenomena Replication Laboratory",
+                    "alternateName": "PRL",
+                    "url": "https://phenomenareplicationlab.ca/",
+                    "logo": "https://phenomenareplicationlab.ca/images/icon.png",
+                    "email": "info@phenomenareplicationlab.ca",
+                    "description": "In pursuit of robotic systems that endure, forever. Phenomena Replication Laboratory (PRL) explores the intersection of homeostasis and robotic endurance, and builds Soloc, an open-source Solar System Localizer for saying where and when for anything in the solar system.",
+                    "founder": {
+                        "@type": "Person",
+                        "name": "Manit Ginoya"
+                    },
+                    "sameAs": [
+                        "https://github.com/PhenomenaRL"
+                    ]
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": "https://phenomenareplicationlab.ca/#website",
+                    "name": "Phenomena Replication Laboratory",
+                    "alternateName": "PRL",
+                    "url": "https://phenomenareplicationlab.ca/",
+                    "publisher": {
+                        "@id": "https://phenomenareplicationlab.ca/#org"
+                    }
+                }
+            ]
+        }
+        </script>
     </head>
 
     <body class="is-preload">
@@ -126,8 +162,8 @@
                             <div class="journal-text">
                                 <h3>Soloc: Solar System Localizer</h3>
                                 <p>
-                                    Solar System localizer & dynamics engine &
-                                    why it is needed.
+                                    Data fusion at any space and time scale,
+                                    from a factory floor to Mars.
                                 </p>
                             </div>
                             <div class="journal-action">

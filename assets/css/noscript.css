@@ -10,6 +10,7 @@ body.is-preload #footer,
 #hero h1,
 #hero-subtitle,
 .journal-main h1,
+.journal-main .journal-date,
 .journal-content {
 	opacity: 1;
 	transform: none;

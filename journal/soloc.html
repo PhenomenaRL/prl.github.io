@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="en">
     <head>
-        <title>Soloc | Phenomena Replication Laboratory</title>
+        <title>Soloc: Solar System Localizer | Phenomena Replication Laboratory</title>
         <meta charset="utf-8" />
         <meta
             name="description"
-            content="Soloc: Solar System Localizer. One way to say where and when for anything in the solar system, shown through a 1,738-entity simulation study spanning the Earth, the Moon and Mars. Phenomena Replication Laboratory (PRL)."
+            content="Soloc (Solar System Localizer) is an open-source ledger that fuses where-and-when data from robots, vehicles and spacecraft into one queryable record. Shown through a 1,738-entity simulation study across the Earth, the Moon and Mars, by Phenomena Replication Laboratory (PRL)."
         />
         <meta
             name="keywords"
-            content="Soloc, Solar System Localizer, spacetimestamp, PRL, Phenomena Replication Laboratory, Space Robotics, Localization, World Model, Apache Arrow, SPICE"
+            content="Soloc, Solar System Localizer, spacetimestamp, open source, localization, multi-robot localization, robot fleet tracking, drones, UAV, data fusion, geospatial, sensor fusion, physical AI, space situational awareness, SSA, satellite conjunction, space robotics, lunar navigation, reference frames, time scales, digital twin, world model, Apache Arrow, NAIF SPICE, PRL, Phenomena Replication Laboratory"
         />
         <link
             rel="canonical"
@@ -24,11 +24,11 @@
         />
         <meta
             property="og:title"
-            content="Soloc | Phenomena Replication Laboratory"
+            content="Soloc: Solar System Localizer | Phenomena Replication Laboratory"
         />
         <meta
             property="og:description"
-            content="Soloc: Solar System Localizer. One way to say where and when for anything in the solar system, shown through a 1,738-entity simulation study spanning the Earth, the Moon and Mars. Phenomena Replication Laboratory (PRL)."
+            content="Soloc (Solar System Localizer) is an open-source ledger that fuses where-and-when data from robots, vehicles and spacecraft into one queryable record. Shown through a 1,738-entity simulation study across the Earth, the Moon and Mars, by Phenomena Replication Laboratory (PRL)."
         />
         <meta
             property="og:image"
@@ -43,11 +43,11 @@
         />
         <meta
             property="twitter:title"
-            content="Soloc | Phenomena Replication Laboratory"
+            content="Soloc: Solar System Localizer | Phenomena Replication Laboratory"
         />
         <meta
             property="twitter:description"
-            content="Soloc: Solar System Localizer. One way to say where and when for anything in the solar system, shown through a 1,738-entity simulation study spanning the Earth, the Moon and Mars. Phenomena Replication Laboratory (PRL)."
+            content="Soloc (Solar System Localizer) is an open-source ledger that fuses where-and-when data from robots, vehicles and spacecraft into one queryable record. Shown through a 1,738-entity simulation study across the Earth, the Moon and Mars, by Phenomena Replication Laboratory (PRL)."
         />
         <meta
             property="twitter:image"
@@ -58,7 +58,7 @@
             name="viewport"
             content="width=device-width, initial-scale=1"
         />
-        <link rel="stylesheet" href="../assets/css/main.css?v=26" />
+        <link rel="stylesheet" href="../assets/css/main.css?v=27" />
         <noscript
             ><link rel="stylesheet" href="../assets/css/noscript.css"
         /></noscript>
@@ -427,6 +427,67 @@
                 }
             }
         </style>
+
+        <!-- Structured data (JSON-LD) -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "BlogPosting",
+                    "@id": "https://phenomenareplicationlab.ca/journal/soloc.html#article",
+                    "headline": "Soloc: Solar System Localizer",
+                    "description": "Soloc (Solar System Localizer) is an open-source ledger that fuses where-and-when data from robots, vehicles and spacecraft into one queryable record. Shown through a 1,738-entity simulation study across the Earth, the Moon and Mars, by Phenomena Replication Laboratory (PRL).",
+                    "keywords": "Soloc, Solar System Localizer, spacetimestamp, open source, localization, multi-robot localization, robot fleet tracking, drones, UAV, data fusion, geospatial, sensor fusion, physical AI, space situational awareness, SSA, satellite conjunction, space robotics, lunar navigation, reference frames, time scales, digital twin, world model, Apache Arrow, NAIF SPICE, PRL, Phenomena Replication Laboratory",
+                    "url": "https://phenomenareplicationlab.ca/journal/soloc.html",
+                    "mainEntityOfPage": "https://phenomenareplicationlab.ca/journal/soloc.html",
+                    "datePublished": "2026-10-11",
+                    "dateModified": "2026-10-11",
+                    "author": [
+                        {
+                            "@type": "Person",
+                            "name": "Manit Ginoya"
+                        },
+                        {
+                            "@type": "Person",
+                            "name": "Nader El-Ghotmi"
+                        },
+                        {
+                            "@type": "Person",
+                            "name": "Osman El-Ghotmi"
+                        }
+                    ],
+                    "publisher": {
+                        "@id": "https://phenomenareplicationlab.ca/#org"
+                    },
+                    "isPartOf": {
+                        "@id": "https://phenomenareplicationlab.ca/#website"
+                    },
+                    "inLanguage": "en",
+                    "image": "https://phenomenareplicationlab.ca/images/soloc/clip_intro_poster.webp",
+                    "about": {
+                        "@id": "https://phenomenareplicationlab.ca/journal/soloc.html#soloc"
+                    }
+                },
+                {
+                    "@type": "SoftwareSourceCode",
+                    "@id": "https://phenomenareplicationlab.ca/journal/soloc.html#soloc",
+                    "name": "Soloc",
+                    "alternateName": "Solar System Localizer",
+                    "description": "Open-source ledger that records where and when anything is, in its reported frame, units and time scale, from robots on a factory floor to spacecraft. Built on Apache Arrow, with NAIF SPICE-backed frame conversion at query time.",
+                    "codeRepository": "https://github.com/PhenomenaRL/soloc",
+                    "license": "https://www.apache.org/licenses/LICENSE-2.0",
+                    "keywords": "localization, multi-robot localization, robot fleet tracking, drones, UAV, data fusion, geospatial, sensor fusion, physical AI, space situational awareness, SSA, satellite conjunction, space robotics, lunar navigation, reference frames, time scales, digital twin, world model, Apache Arrow, NAIF SPICE",
+                    "author": {
+                        "@id": "https://phenomenareplicationlab.ca/#org"
+                    },
+                    "maintainer": {
+                        "@id": "https://phenomenareplicationlab.ca/#org"
+                    }
+                }
+            ]
+        }
+        </script>
     </head>
 
     <body class="journal-body is-preload">
@@ -555,6 +616,9 @@
             <!-- Main Content (80% width on Desktop) -->
             <main class="journal-main">
                 <h1 id="title">Soloc: Solar System Localizer</h1>
+                <p class="journal-date">
+                    Published <time datetime="2026-10-11">October 11, 2026</time>
+                </p>
 
                 <div class="journal-content">
                     <!-- ============ PURPOSE & DESIGN ============ -->

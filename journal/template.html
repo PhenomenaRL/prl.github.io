@@ -1,16 +1,120 @@
 <!doctype html>
 <html lang="en">
     <head>
-        <title>Journal Template | Phenomena Replication Laboratory</title>
+        <!--
+            NEW POST CHECKLIST (copy this file to journal/<slug>.html, then):
+            1. DELETE the robots noindex line below.
+            2. Replace every POST_TITLE, POST_DESCRIPTION, POST_SLUG,
+               POST_KEYWORDS, YYYY-MM-DD and author placeholder, here and
+               in the JSON-LD block. Keep the description identical in the
+               meta, OG, Twitter and JSON-LD tags, and keep the authors
+               identical to the "Authors:" footer.
+            3. Optional: add a post image (og:image, twitter:image, and
+               "image" in the JSON-LD), as soloc.html does. Otherwise
+               delete the image lines.
+            4. Add a <url> entry for the post to /sitemap.xml with
+               <lastmod>, and a journal card on index.html.
+            5. When the post content changes later, update "dateModified",
+               the visible "Updated" date and the sitemap <lastmod>.
+               Style or navbar-only edits don't count.
+        -->
+        <title>POST_TITLE | Phenomena Replication Laboratory</title>
         <meta charset="utf-8" />
+        <meta name="robots" content="noindex" />
+        <meta
+            name="description"
+            content="POST_DESCRIPTION"
+        />
+        <meta
+            name="keywords"
+            content="POST_KEYWORDS, PRL, Phenomena Replication Laboratory"
+        />
+        <link rel="canonical" href="https://phenomenareplicationlab.ca/journal/POST_SLUG.html" />
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content="https://phenomenareplicationlab.ca/journal/POST_SLUG.html" />
+        <meta
+            property="og:title"
+            content="POST_TITLE | Phenomena Replication Laboratory"
+        />
+        <meta
+            property="og:description"
+            content="POST_DESCRIPTION"
+        />
+        <meta
+            property="og:image"
+            content="https://phenomenareplicationlab.ca/images/POST_SLUG/POST_IMAGE.webp"
+        />
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image" />
+        <meta
+            property="twitter:url"
+            content="https://phenomenareplicationlab.ca/journal/POST_SLUG.html"
+        />
+        <meta
+            property="twitter:title"
+            content="POST_TITLE | Phenomena Replication Laboratory"
+        />
+        <meta
+            property="twitter:description"
+            content="POST_DESCRIPTION"
+        />
+        <meta
+            property="twitter:image"
+            content="https://phenomenareplicationlab.ca/images/POST_SLUG/POST_IMAGE.webp"
+        />
+
         <meta
             name="viewport"
             content="width=device-width, initial-scale=1"
         />
-        <link rel="stylesheet" href="../assets/css/main.css?v=26" />
+        <link rel="stylesheet" href="../assets/css/main.css?v=27" />
         <noscript
             ><link rel="stylesheet" href="../assets/css/noscript.css"
         /></noscript>
+
+        <!-- Structured data (JSON-LD) -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "BlogPosting",
+                    "@id": "https://phenomenareplicationlab.ca/journal/POST_SLUG.html#article",
+                    "headline": "POST_TITLE",
+                    "description": "POST_DESCRIPTION",
+                    "url": "https://phenomenareplicationlab.ca/journal/POST_SLUG.html",
+                    "mainEntityOfPage": "https://phenomenareplicationlab.ca/journal/POST_SLUG.html",
+                    "datePublished": "YYYY-MM-DD",
+                    "dateModified": "YYYY-MM-DD",
+                    "author": [
+                        {
+                            "@type": "Person",
+                            "name": "Author A"
+                        },
+                        {
+                            "@type": "Person",
+                            "name": "John Smith"
+                        },
+                        {
+                            "@type": "Person",
+                            "name": "Jane Smith"
+                        }
+                    ],
+                    "publisher": {
+                        "@id": "https://phenomenareplicationlab.ca/#org"
+                    },
+                    "isPartOf": {
+                        "@id": "https://phenomenareplicationlab.ca/#website"
+                    },
+                    "inLanguage": "en",
+                    "image": "https://phenomenareplicationlab.ca/images/POST_SLUG/POST_IMAGE.webp"
+                }
+            ]
+        }
+        </script>
     </head>
 
     <body class="journal-body is-preload">
@@ -94,6 +198,12 @@
                 <h1 id="title">
                     Resilience for Autonomous Systems: A Framework
                 </h1>
+                <!-- Dates must match datePublished / dateModified in the JSON-LD.
+                     Add the "Updated" part only after a real content change. -->
+                <p class="journal-date">
+                    Published <time datetime="YYYY-MM-DD">Month D, YYYY</time>
+                    <!-- &middot; Updated <time datetime="YYYY-MM-DD">Month D, YYYY</time> -->
+                </p>
 
                 <div class="journal-content">
                     <section id="intro">
