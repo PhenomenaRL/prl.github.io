@@ -8,7 +8,9 @@
                POST_KEYWORDS, YYYY-MM-DD and author placeholder, here and
                in the JSON-LD block. Keep the description identical in the
                meta, OG, Twitter and JSON-LD tags, and keep the authors
-               identical to the "Authors:" footer.
+               identical to the "Authors:" footer. JSON-LD dates need a
+               time and zone, e.g. 2026-12-08T10:00:00-05:00 (use -04:00
+               in summer); the visible <time datetime> can stay a plain date.
             3. Optional: add a post image (og:image, twitter:image, and
                "image" in the JSON-LD), as soloc.html does. Otherwise
                delete the image lines.
@@ -87,8 +89,8 @@
                     "description": "POST_DESCRIPTION",
                     "url": "https://phenomenareplicationlab.ca/journal/POST_SLUG.html",
                     "mainEntityOfPage": "https://phenomenareplicationlab.ca/journal/POST_SLUG.html",
-                    "datePublished": "YYYY-MM-DD",
-                    "dateModified": "YYYY-MM-DD",
+                    "datePublished": "YYYY-MM-DDTHH:MM:SS-05:00",
+                    "dateModified": "YYYY-MM-DDTHH:MM:SS-05:00",
                     "author": [
                         {
                             "@type": "Person",
@@ -104,10 +106,20 @@
                         }
                     ],
                     "publisher": {
-                        "@id": "https://phenomenareplicationlab.ca/#org"
+                        "@type": "Organization",
+                        "@id": "https://phenomenareplicationlab.ca/#org",
+                        "name": "Phenomena Replication Laboratory",
+                        "url": "https://phenomenareplicationlab.ca/",
+                        "logo": {
+                            "@type": "ImageObject",
+                            "url": "https://phenomenareplicationlab.ca/images/icon.png"
+                        }
                     },
                     "isPartOf": {
-                        "@id": "https://phenomenareplicationlab.ca/#website"
+                        "@type": "WebSite",
+                        "@id": "https://phenomenareplicationlab.ca/#website",
+                        "name": "Phenomena Replication Laboratory",
+                        "url": "https://phenomenareplicationlab.ca/"
                     },
                     "inLanguage": "en",
                     "image": "https://phenomenareplicationlab.ca/images/POST_SLUG/POST_IMAGE.webp"
