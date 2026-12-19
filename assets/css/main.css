@@ -1020,6 +1020,10 @@ body:not(.is-preload) .journal-column {
     font-size: 0.65rem;
     border-top: 1px solid rgba(0, 0, 0, 0.05);
     transition: opacity 0.325s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
 }
 
 body.is-preload #footer {
@@ -1030,6 +1034,42 @@ body.is-preload #footer {
     margin: 0;
     letter-spacing: 0.15rem;
     text-transform: uppercase;
+}
+
+#footer .socials {
+    display: flex;
+    gap: 1.1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9rem;
+    line-height: 1;
+}
+
+#footer .socials a {
+    display: block;
+    color: inherit;
+    border-bottom: none;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+}
+
+#footer .socials a:hover,
+#footer .socials a:focus-visible {
+    color: #000;
+}
+
+#footer .socials svg {
+    display: block;
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+}
+
+#footer .socials .icon:before {
+    display: block;
+    width: 1em;
+    text-align: center;
 }
 
 /* Mobile Navbar Stowed Behavior */
@@ -1118,6 +1158,13 @@ body.is-preload #footer {
         padding: 0.6rem 1rem;
         text-align: center;
         font-size: 0.55rem;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    #footer .socials {
+        font-size: 0.85rem;
+        gap: 1.4rem;
     }
 
     #footer p {
