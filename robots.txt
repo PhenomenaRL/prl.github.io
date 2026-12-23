@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://phenomenareplicationlab.ca/sitemap.xml
+Sitemap: https://phenomenarl.com/sitemap.xml

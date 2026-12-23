@@ -1,7 +1,7 @@
 # prl.github.io
 
 Website of the Phenomena Replication Laboratory (PRL), served by GitHub Pages at
-[phenomenareplicationlab.ca](https://phenomenareplicationlab.ca).
+[phenomenarl.com](https://phenomenarl.com).
 
 Plain static HTML/CSS/JS, no build step.
 
